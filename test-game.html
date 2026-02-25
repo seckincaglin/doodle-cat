@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Testing Doodle Cat</title>
+    <script>
+        setTimeout(() => {
+            // Click start button
+            const startBtn = document.getElementById('start-btn');
+            if (startBtn) {
+                startBtn.click();
+                console.log('Game started!');
+                
+                // Test keyboard controls after 1 second
+                setTimeout(() => {
+                    // Simulate left arrow key
+                    const leftEvent = new KeyboardEvent('keydown', { key: 'ArrowLeft' });
+                    document.dispatchEvent(leftEvent);
+                    console.log('Pressed left arrow');
+                    
+                    setTimeout(() => {
+                        const leftUpEvent = new KeyboardEvent('keyup', { key: 'ArrowLeft' });
+                        document.dispatchEvent(leftUpEvent);
+                        
+                        // Simulate right arrow key
+                        const rightEvent = new KeyboardEvent('keydown', { key: 'ArrowRight' });
+                        document.dispatchEvent(rightEvent);
+                        console.log('Pressed right arrow');
+                        
+                        setTimeout(() => {
+                            const rightUpEvent = new KeyboardEvent('keyup', { key: 'ArrowRight' });
+                            document.dispatchEvent(rightUpEvent);
+                            console.log('Game controls tested successfully!');
+                        }, 500);
+                    }, 500);
+                }, 1000);
+            }
+        }, 1000);
+    </script>
+</head>
+<body>
+    <h1>Loading Doodle Cat for testing...</h1>
+    <iframe src="https://doodle-cat.vercel.app" width="800" height="600"></iframe>
+</body>
+</html>

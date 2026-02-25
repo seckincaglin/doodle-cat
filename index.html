@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <title>Doodle Cat 🐱</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui-overlay">
+            <div id="score">Score: 0</div>
+            <div id="high-score">Best: 0</div>
+        </div>
+        <div id="game-over" class="hidden">
+            <h2>Game Over! 😿</h2>
+            <p id="final-score">Score: 0</p>
+            <p id="final-high-score">Best: 0</p>
+            <button id="restart-btn">Play Again 🐾</button>
+        </div>
+        <div id="start-screen">
+            <h1>🐱 Doodle Cat 🐱</h1>
+            <p>Tap left/right or tilt to move</p>
+            <p>Bounce high and avoid dogs!</p>
+            <button id="how-to-play-btn">How to Play 📖</button>
+            <button id="start-btn">Start Game 🎮</button>
+        </div>
+        <div id="how-to-play-screen" class="hidden">
+            <h2>🎮 How to Play 🎮</h2>
+            <div class="instructions">
+                <div class="instruction-item">
+                    <span class="emoji">⬅️➡️</span>
+                    <p><strong>Move:</strong> Use arrow keys, A/D keys, tap left/right side of screen, or tilt your device</p>
+                </div>
+                <div class="instruction-item">
+                    <span class="emoji">🦘</span>
+                    <p><strong>Jump:</strong> Land on platforms to bounce higher automatically</p>
+                </div>
+                <div class="instruction-item">
+                    <span class="emoji">🟫</span>
+                    <p><strong>Brown Platforms:</strong> Normal platforms - bounce once</p>
+                </div>
+                <div class="instruction-item">
+                    <span class="emoji">🔵</span>
+                    <p><strong>Blue Platforms:</strong> Moving platforms - ride them!</p>
+                </div>
+                <div class="instruction-item">
+                    <span class="emoji">🟢</span>
+                    <p><strong>Green Platforms:</strong> Spring platforms - super jump!</p>
+                </div>
+                <div class="instruction-item">
+                    <span class="emoji">🤎</span>
+                    <p><strong>Tan Platforms:</strong> Breakable - use once then disappear</p>
+                </div>
+                <div class="instruction-item">
+                    <span class="emoji">🐶</span>
+                    <p><strong>Dogs:</strong> Avoid them! They'll end your game</p>
+                </div>
+                <div class="instruction-item">
+                    <span class="emoji">💧</span>
+                    <p><strong>Water:</strong> Cats don't like water - stay away!</p>
+                </div>
+                <div class="instruction-item">
+                    <span class="emoji">🧶</span>
+                    <p><strong>Yarn Ball:</strong> Shield power-up (5 seconds)</p>
+                </div>
+                <div class="instruction-item">
+                    <span class="emoji">🌿</span>
+                    <p><strong>Catnip:</strong> Speed boost (3 seconds)</p>
+                </div>
+                <div class="instruction-item">
+                    <span class="emoji">🐟</span>
+                    <p><strong>Fish:</strong> Bonus +50 points!</p>
+                </div>
+                <div class="instruction-item">
+                    <span class="emoji">🎯</span>
+                    <p><strong>Goal:</strong> Jump as high as you can and beat your high score!</p>
+                </div>
+            </div>
+            <button id="back-to-start-btn">Back 🔙</button>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>

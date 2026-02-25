@@ -1,0 +1,19 @@
+{
+  "name": "doodle-cat",
+  "version": "1.0.0",
+  "description": "A fun Doodle Jump clone with a cat theme",
+  "main": "game.js",
+  "scripts": {
+    "build": "mkdir -p www && cp index.html style.css game.js www/",
+    "sync": "npm run build && npx cap sync ios"
+  },
+  "keywords": ["game", "cat", "doodle", "jump"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@capacitor/cli": "^8.1.0",
+    "@capacitor/core": "^8.1.0",
+    "@capacitor/ios": "^8.1.0"
+  }
+}
